@@ -20,7 +20,7 @@ cluster:
   secretboxEncryptionSecret: op://Cloudlab/talos/CLUSTER_SECRETBOXENCRYPTIONSECRET
 
   apiServer:
-    image: registry.k8s.io/kube-apiserver:v1.37.4
+    image: registry.k8s.io/kube-apiserver:v1.38.0
     extraArgs:
       feature-gates: MutablePVNodeAffinity=true
     certSANs:
